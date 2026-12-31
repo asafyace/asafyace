@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Asaf 👋
 
-<!--
-**asafyace/asafyace** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Solutions Engineer @ Coralogix**  
+⚙️ 15+ years across DevOps, system integrations and customer-facing engineering  
+🤖 I build AI agents, and the tools that catch them when they fail  
+🎤 Former Tel Aviv University lecturer and MTAHack co-organizer  
 
-Here are some ideas to get you started:
+### Featured projects
+🧩 [collector-hub](https://github.com/asafyace/collector-hub): know what breaks before you upgrade your OpenTelemetry Collector  
+🤖 [agent-boardroom](https://github.com/asafyace/agent-boardroom): watch one broken AI agent change a board's vote  
+🧠 [olly-brain-template](https://github.com/asafyace/olly-brain-template): teach an AI agent your system before it gets paged  
+🗺️ [reportit](https://github.com/asafyace/reportit): street hazard reporting on a map  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤝 [Let's connect on LinkedIn](https://www.linkedin.com/in/asaf-yaron)
