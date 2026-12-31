@@ -8,7 +8,7 @@
 🚀 **Solutions Engineer @ Coralogix**  
 ⚙️ 15+ years across DevOps, system integrations and customer-facing engineering  
 🤖 I build AI agents, and the tools that catch them when they fail  
-🎤 Former Tel Aviv University lecturer and MTAHack co-organizer  
+🎤 Former Tel Aviv University lecturer and [MTAHack co-organizer](https://www.youtube.com/watch?v=598lkhzBx90)  
 
 ### Featured projects
 🧩 [collector-hub](https://github.com/asafyace/collector-hub): know what breaks before you upgrade your OpenTelemetry Collector [![tests](https://github.com/asafyace/collector-hub/actions/workflows/test.yml/badge.svg)](https://github.com/asafyace/collector-hub/actions/workflows/test.yml)  
