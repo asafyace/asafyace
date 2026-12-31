@@ -6,6 +6,7 @@
 [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/03r6fjxj06h0lxvc1y32nhy9h)
 
 🚀 **Solutions Engineer @ Coralogix**  
+🔌 Built [32 production grade integrations](https://claude.ai/artifact/HaVxuogHYujxC42CBmFJGv) used by Fortune 500 companies  
 ⚙️ 15+ years across DevOps, system integrations and customer-facing engineering  
 🤖 I build AI agents, and the tools that catch them when they fail  
 🎤 Former Tel Aviv University lecturer and [MTAHack co-organizer](https://www.youtube.com/watch?v=598lkhzBx90) <a href="https://www.youtube.com/watch?v=598lkhzBx90"><img src="https://cdn.simpleicons.org/youtube/FF0000" alt="Watch the MTAHack video on YouTube" width="16" height="16"></a>  
